@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>2 Player Dice Game</title>
+    <link rel="stylesheet" href="dice.css">
+</head>
+<body>
+
+    <div class="game">
+        <h1>🎲 2 Player Dice Game</h1>
+
+        <div class="players">
+            <div class="player active" id="player-0">
+                <h2>Player 1</h2>
+                <p>Total Score: <span id="score-0">0</span></p>
+            </div>
+
+            <div class="player" id="player-1">
+                <h2>Player 2</h2>
+                <p>Total Score: <span id="score-1">0</span></p>
+            </div>
+        </div>
+
+        <div class="dice" id="dice">1</div>
+
+        <button onclick="rollDice()">Roll Dice</button>
+        <button onclick="resetGame()" class="reset">Reset</button>
+
+        <p class="turn">Current Turn: <span id="turn">Player 1</span></p>
+    </div>
+
+    <script src="dice.js"></script>
+</body>
+</html>
